@@ -1,0 +1,84 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+h3 {
+    color: rgb(216, 35, 35);
+}
+
+h1 {
+    color: rgb(0, 0, 255);
+}
+
+#login,
+#signup {
+    color: rgb(16, 188, 245);
+    background-color: white;
+}
+
+.upvote,
+.answer {
+    color: greenyellow;
+    background-color: rgb(205, 145, 95);
+}
+
+div p {
+    color: brown;
+}
+
+p+h3 {
+    text-decoration: underline;
+}
+
+span>button {
+    color: aquamarine;
+}
+
+input[type="text"] {
+    color: rgb(88, 187, 233);
+}
+
+input[type="password"] {
+    color: purple;
+}
+
+button:hover {
+    background-color: rgb(183, 101, 101);
+    color: rgb(9, 5, 7);
+}
+
+h1:hover {
+    color: red;
+}
+
+button:active {
+    background-color: pink;
+}
+
+div:nth-of-type(2) {
+    color: wheat;
+
+}
+
+#myname p {
+    color: green;
+}
+
+
+input[type="myname"] {
+    color: green;
+
+}
+
+h1::first-letter {
+    color: green;
+}
+
+p::first-line {
+    color: rgb(3, 219, 243);
+}
+
+p::selection {
+    color: rgb(23, 235, 20);
+}

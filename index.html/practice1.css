@@ -1,0 +1,36 @@
+#mainTopic {
+    color: blue;
+}
+
+* {
+    text-align: center;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.content {
+    color: white;
+    background-color: cornflowerblue;
+}
+
+div button {
+    background-color: purple;
+    color: azure;
+}
+
+div button:hover {
+    background-color: yellow;
+    color: rgb(8, 8, 220);
+}
+
+h1::first-letter {
+    color: red;
+}
+
+input[type="checkbox"]:checked+label {
+    color: green;
+}

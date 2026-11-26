@@ -1,0 +1,45 @@
+#container {
+    height: 400px;
+    width: 400px;
+    background-color: #e4f6f6;
+    border: 2px solid black;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 2px 3px 20px;
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(217, 214, 214);
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 35px;
+    text-align: center;
+    text-decoration: dotted;
+}
+
+#navbar {
+    height: 50px;
+    width: 350px;
+    background-color: rgb(249, 205, 212);
+    display: flex;
+    border: 2px solid rgb(243, 118, 69);
+    border-radius: 7px;
+    justify-items: flex-start;
+    align-content: center;
+    box-shadow: 2px 3px 9px;
+
+}
+
+.option {
+    height: 50px;
+    width: 80px;
+    border-radius: 10px;
+    margin-left: 5px;
+    font-size: 24px;
+    line-height: 50px;
+}

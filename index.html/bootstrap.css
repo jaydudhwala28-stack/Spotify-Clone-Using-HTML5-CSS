@@ -1,0 +1,24 @@
+.btn-warning:hover {
+    background-color: pink;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.9);
+}
+
+.btn-primary {
+    border-radius: 19px;
+    margin-left: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.btn-group {
+    border-radius: 25px;
+    margin-left: 10px;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 0 10px;
+}
